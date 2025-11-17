@@ -1,0 +1,12 @@
+.idea
+.venv
+.env
+.DS_Store
+.project_config
+.cache
+
+__pycache__
+
+
+poetry.lock
+pyproject.toml
